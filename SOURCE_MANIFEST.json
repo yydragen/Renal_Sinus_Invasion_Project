@@ -1,0 +1,848 @@
+[
+  {
+    "path": "scripts/en_core.py",
+    "sha256": "6a9b4bb7e5218a864e25cba167202b1d9fcc334ec3a284f08a6d4f2114b458c4",
+    "original_sha256": "70ac823e989233bf6bef475057f0672fc3578105171bcfb61e26a8986470a944",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "scripts/run_en.py",
+    "sha256": "53c89c4df901dad5a227cc46541799ff9b97f2918f9e2408fb0dabc161f51f94",
+    "original_sha256": "240cb296c7e12f52de1dc42647a6d3640af639c2be89b6c3a41e58c5445fa824",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "scripts/verify_analysis.py",
+    "sha256": "164bb08b9ab703c4dca17bf9fbd910d7ac65e3045673b9db10534261e4a17c88",
+    "original_sha256": "9e69d0a849fe6fd48705115510b5e5d0573e09f404c26d478edd73880ef9ec62",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "scripts/publication_theme.R",
+    "sha256": "34a179e821c2cdbc051ff8cba7abdc91425e2f06afb1bd423df7c3a2a961a097",
+    "original_sha256": "2997263b3a09c7aa66a78a25b8fe28b3a5dcbaa82d9b401c7681214f235bb601",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "06_gnn/scripts/gnn_core.py",
+    "sha256": "4e3462337bd1a48ffced7e966dad1b3840f09d64d5d956b3ac8be2aab85dbeb0",
+    "original_sha256": "f2ef30e4b6fba5e9c6e1fbb459b6170c2b4f45a62b4e0d552f891db4e7896edb",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "06_gnn/scripts/report_gnn.py",
+    "sha256": "96f5783c193fb4a665d009ddbf173b55de7551cb8f3cdd6ee373dbfb0d1d8d84",
+    "original_sha256": "acca9f0b37eca466080e35234486ff53e4dccfd4181bbcbc514e35741857009e",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "06_gnn/scripts/run_gnn.py",
+    "sha256": "cdb44c9e5510d21cd182955b6e743a180f133a81059817f67fbb28a53d9c9da6",
+    "original_sha256": "0520a7f7d2894e697038a60c753ea5f1a29e811921097c5d126d90fd650572df",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "06_gnn/scripts/verify_gnn.py",
+    "sha256": "09eed3e0e6060177bfd8484f66d7bf7f18259af79eb5be0ebda0cb9ffb9c69c1",
+    "original_sha256": "ebd4a9fb12c93af773a42ec70cfd7fe719f21c48f73e0f56a571fd344ec7d4da",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "07_calibration_dca/scripts/calibration_core.py",
+    "sha256": "bff48f96f824091d7cffaf0e507a0446112db6dd7050cb25353680a17a3c0fb9",
+    "original_sha256": "2a7e1f1150dc2a699813dbc1e5a6d9c3dc6135ddd6ac0fbc871dedeaf83cad83",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "07_calibration_dca/scripts/crossfit_models.py",
+    "sha256": "84a8d380c8b3664838598a83274aa084d5d83010669862d586422413ab504d40",
+    "original_sha256": "7e58aac1ac2ac2c9f0cdaa6c44e7a334188d1b626a6ef2f360f6741ed98b2360",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "07_calibration_dca/scripts/evaluate_calibration.py",
+    "sha256": "84031f1271635af8d183f00c808cbd3c7f22154325c8d9835713a7c2d0e7fef3",
+    "original_sha256": "6ab98603e52ebddf51db7e1d2d083219044c2d603246315843b96a40d7eb0ae1",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "07_calibration_dca/scripts/report_calibration.py",
+    "sha256": "f5d4be409f42aa13e27187108ce3e5a81459926224ca4674bdb01143d95d5f9e",
+    "original_sha256": "f0a8fd50299523e4cb0e3ba38b4a9258472665d1ae50b09def97c0f098f92865",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "07_calibration_dca/scripts/run_calibration.py",
+    "sha256": "988ace2d39d2d483dbfc714210698c6752ed2956aa8e4b7aeb88a575115e3e87",
+    "original_sha256": "fcef7e6866a3f9cdf426b7318f8baeb3d9c4e684e900e8d82995401fa55a97ef",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "07_calibration_dca/scripts/verify_calibration.py",
+    "sha256": "4a189e1c052574eb1617b9f8d7536d820b1e24609a0b06c7417908d2e1d2d02c",
+    "original_sha256": "83814e4fc5774552e0111ff2c01f9f10503a00273c69c1e00d4feffdf9a2c05b",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "24_joint_transcriptomics/scripts/check_cptac_influence.R",
+    "sha256": "2806d487bce034edb5da56bf15d8d15ecbf828d676ab070c3d083594fbba703c",
+    "original_sha256": "76b0bb7e84e79e645259d19827291869cbe5d105cca207f3dac5d6f741d37c50",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "24_joint_transcriptomics/scripts/finish_report.py",
+    "sha256": "960f9e1186fdf3c68a7da97c4af24d1645b110fd0d28c73aefd58aa2df35ae05",
+    "original_sha256": "960f9e1186fdf3c68a7da97c4af24d1645b110fd0d28c73aefd58aa2df35ae05",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "24_joint_transcriptomics/scripts/install_dependencies.R",
+    "sha256": "a0e79fedfad82d9c2a999d5c0d744a74cf0bb68bbd3f6979180a7711b7508d1a",
+    "original_sha256": "771d3f2a360795777aec3a4ae6e541e5a4d7f62d289dfd97707bb08fdb0b34a4",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "24_joint_transcriptomics/scripts/plot_joint_analysis.R",
+    "sha256": "3e8bc31647501495d071a217bf0e6085b91e42919fc8b1c1e618f96e291d9d8a",
+    "original_sha256": "3e8bc31647501495d071a217bf0e6085b91e42919fc8b1c1e618f96e291d9d8a",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "24_joint_transcriptomics/scripts/run_joint_analysis.R",
+    "sha256": "5a2c6edf4ad3eb395f5deec1767799f0848c75c6c863d3e01d279ad8538f8be2",
+    "original_sha256": "5a2c6edf4ad3eb395f5deec1767799f0848c75c6c863d3e01d279ad8538f8be2",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "24_joint_transcriptomics/scripts/verify_summarize.py",
+    "sha256": "805c175dbac30a2c72530e2e7d9c838887fc676ccebe791df26d8ce3dfcd5182",
+    "original_sha256": "74e089cb85974c6c6db7de65407f6f7bf233e40d4c7387816b248593ac48c283",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "25_radiomics_constrained_transcriptomics/scripts/export_expression.R",
+    "sha256": "a3556ba3636298a4c06db476b2ea37a919ffd8cb6ee17289f7f9c9720087c5e7",
+    "original_sha256": "88c284b2d06548122e65bf6fdf47bc8bf4cd57ffcd2b7ee385031f1e7f02730b",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "25_radiomics_constrained_transcriptomics/scripts/plot_results.R",
+    "sha256": "58c6ba5e53bda43827e17e42c4a1aec740517ec948658c3221523a1f7c567291",
+    "original_sha256": "1be24614b3f53301d530ccbd7e1dde717e8bb394f3a390d50e551fe043174301",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "25_radiomics_constrained_transcriptomics/scripts/prepare_inputs.py",
+    "sha256": "37009b728d9ab6754c139b9a7bf49195d408c4aa1fa7b2f0387e0e4ba75ceee0",
+    "original_sha256": "d8de16d8b8c3f526955976809af08232a86a6ebcb2321dadd9abf2166a159a49",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "25_radiomics_constrained_transcriptomics/scripts/replay_primary_permutations.py",
+    "sha256": "8c5df5fa0907bdbf8e298041295ca21181235279ca1d1ad03c2110b2bce6e7e0",
+    "original_sha256": "eff5788511ad6166b72513c41c80ab3768b703f05fcd90ec21777f9f1bf3a4a7",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "25_radiomics_constrained_transcriptomics/scripts/run_radiomics_associations.py",
+    "sha256": "3bd38ac7a564212a21ff33729b5ad316a19eef8cd8285ce274d8e92ba62658eb",
+    "original_sha256": "0a8f898df24629fa75baadd41a42650d294780618842cb568835e4cb804e320a",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "25_radiomics_constrained_transcriptomics/scripts/verify_expression_export.R",
+    "sha256": "ef12ea1b531f816f646e33c42b1852c29bbef6861680cd627805794a01b6321d",
+    "original_sha256": "2e895f0c7fe576bca8f36b3890af5a0fd94789988923fed6ff1aa9427dd560f5",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "25_radiomics_constrained_transcriptomics/scripts/verify_summarize.py",
+    "sha256": "0f640505913ccd0f8e8f776d531dbc67ffd2f8c5b1174cea6ebb66e0e9d9c72b",
+    "original_sha256": "8e7b2b134515411dbd756a7836590d52a54a7ce8e515416dfc100dffabb3d22c",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "25_radiomics_constrained_transcriptomics/scripts/write_report.py",
+    "sha256": "0e3806f164e15926a0a2ab6a010f7448da4d91bde0450abc50c20e9d46362747",
+    "original_sha256": "6617ced8e10209c6d5b410925a86239247cd6856ed2cf26ed34bde77eccc3195",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "26_model_output_transcriptomics/scripts/bootstrap_scores.py",
+    "sha256": "79d06ed289007930acf75935f3191ce9d6382e4c8bec29d84aa748898500d5cf",
+    "original_sha256": "b9b326155c2729b6be1db9b6eb6ee3370b8766569e424ad164b60cae028d050b",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "26_model_output_transcriptomics/scripts/close_archive.py",
+    "sha256": "139ef87045146711ba8afa6b23e59df7dfcd561c6a8e57d88316fc551067cccd",
+    "original_sha256": "bb3f61a69c2b74e450ae2b786f2652663c8a5da5698c83ff461b10c9c3ab87ee",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "26_model_output_transcriptomics/scripts/permutation_core.py",
+    "sha256": "04d8035e5f32aa04263ac850a65e9e4513f8c6f8adad49cddd6e95a127aed904",
+    "original_sha256": "04d8035e5f32aa04263ac850a65e9e4513f8c6f8adad49cddd6e95a127aed904",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "26_model_output_transcriptomics/scripts/plot_results.R",
+    "sha256": "a52513d196c35a10ee948f0389658b05b7d1b1b9176a18363cff8f06ec237eba",
+    "original_sha256": "3c49a4ff40f0a32e275bf0192b986304d78356441f495713e15cee3ca8475346",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "26_model_output_transcriptomics/scripts/prepare_inputs.py",
+    "sha256": "fc8cb1c685fb7dc4431e13ed2be68233ffee8085a7505165736b444878aa07ae",
+    "original_sha256": "3deb2cf8fdd8ac89559238555a045d327f097d547c7e0efeea7ca9b0df99421c",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "26_model_output_transcriptomics/scripts/replay_primary_permutations.py",
+    "sha256": "466652db6721fee21d6a3fad222ae7ce3f21c86c1c9e40ee593fe9706a8265d5",
+    "original_sha256": "466652db6721fee21d6a3fad222ae7ce3f21c86c1c9e40ee593fe9706a8265d5",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "26_model_output_transcriptomics/scripts/run_model_associations.py",
+    "sha256": "6912a8b88bd7f581befce4d0b0ea2974ae3a1861b9d0fa54c81f3942f4c3d791",
+    "original_sha256": "61ebddaf19bbbbd5f44f97e651d055d6174396625e20412282077da025ebb03b",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "26_model_output_transcriptomics/scripts/verify_results.py",
+    "sha256": "8f999ed7c017c6e804388501bac56cf2e8662b752ba89b9bdc63edbe99096295",
+    "original_sha256": "d99f1c549986dc525715ad8ed87d775f902b6ade6336018df9b645d0974ceab1",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "32_assisted_reader_statistics/scripts/analyse.py",
+    "sha256": "0194d20281dc0ce57d1a02790ce6910f75d46ebb9f58e85b6c0da77ca79536bf",
+    "original_sha256": "6da71093374832d331856d965dbbf2913a434787a069a2386476829b762b41bc",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "32_assisted_reader_statistics/scripts/plot_readers.R",
+    "sha256": "f42060d8aaaacf07a5310de074e776fcb1f5749d825bbd79dd5dec91a43f9655",
+    "original_sha256": "1210a2b2cd320b110abb42b6a71ff3183265a7f7546f7e9c2ed04ab60cb2686f",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "34_single_cell_reference_intake/scripts/audit_gene_mapping.py",
+    "sha256": "e6d8f9b63fa22c94e9edfcd2ea590cf2767fd4a80a08178e14d2537841de7e6a",
+    "original_sha256": "af58366cf6538ede89c526626845acb47baf7f215cbbaed764b339850b0f38dd",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "34_single_cell_reference_intake/scripts/audit_inputs.py",
+    "sha256": "5cbe117a73e30ce3d8329a38d2ed5fba00907f64834322db5fb941100f132fd7",
+    "original_sha256": "66f8006916978bfa30a85be7b776f609b6a5ad088e7465b62961868965ed33c9",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "34_single_cell_reference_intake/scripts/audit_references.py",
+    "sha256": "76ad31be26a523e03267c41a0996cb451bfd236458e59e7ff4607b51ba6da881",
+    "original_sha256": "885d95acfeae227696f6476a1b93028838c08726b9b88ec3499ad32615968398",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "34_single_cell_reference_intake/scripts/fetch_reference.py",
+    "sha256": "1a99000859136f69875802fe250816d25c1217beaf78a5f11579ad6b27475161",
+    "original_sha256": "9b6fe8ec6d8d636c853e980edabc64146fea2b785d3509b2c14643b751336650",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "34_single_cell_reference_intake/scripts/finalize_intake.py",
+    "sha256": "f14dd85c7c0a5e1d0b602bcf1719fcd2a73ce1913e1e766ab370093704139145",
+    "original_sha256": "31e05d434b1a409144a2bfee776513ac7ee8cc6e8b350afd1c7580ea7bcb39c6",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "36_single_cell_reference_validation/scripts/audit_erythroid.py",
+    "sha256": "376bb0cdd177b13da2df20c854e5a85faa57fa6c3c553c4aec842658d77a55f1",
+    "original_sha256": "9887c629cc2651b75fd12f134ac54637877e474930410cb80e585d404803456f",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "36_single_cell_reference_validation/scripts/audit_mixture_replay.py",
+    "sha256": "93137aef0c4a880d4d537e30fef753e18d249f1dc0b90b9716f3a460dc74a895",
+    "original_sha256": "3f93675bc8bf4500b5926dee7db0d97fdef09ac6a46ad2157a97f6c403d02307",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "36_single_cell_reference_validation/scripts/build_stage_report.py",
+    "sha256": "3e3a54d94f51081c24c2950bf011a57c9085fe9c8537afebfc13b7935751157d",
+    "original_sha256": "d02777b9868cc6712999f0e45c904b4b3c6478526f354f36296d3af57840d374",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "36_single_cell_reference_validation/scripts/diagnose_ambiguous_component.py",
+    "sha256": "7fc466d8728b43ca263ca18aabd5bf72848a488208bc5f7070457b9ec87445e2",
+    "original_sha256": "cf039c19342b6e1c6df853ddc205946325056079aacc37c565ccc4c99f43d733",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "36_single_cell_reference_validation/scripts/export_sampler_audit.R",
+    "sha256": "acc68bc27828e812fa74bcfc81c4af25c5cb06197adfb1387fc362464fbcf094",
+    "original_sha256": "99c05d0ad3ffba35b8eca0b2a3a7cf724665e4e1f6eabd8c49d5803d679c9f7b",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "36_single_cell_reference_validation/scripts/install_bayesprism.R",
+    "sha256": "49f910f3bd393461f51358db8adfc09b1257d4011dd0b28f7373535c14649f72",
+    "original_sha256": "17915e48aa3213c46d048ca517789955a3a31606f4c0535724c83cbfccef8361",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "36_single_cell_reference_validation/scripts/plot_reference_validation.R",
+    "sha256": "07484730001296d34719e3b00198ca4fa7dba6ca91f8f0fab858c4974b02978b",
+    "original_sha256": "eed4343a0c0a0110ca526125fd2702127064a9ec6857bf4ad5e8117b17dd222a",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "36_single_cell_reference_validation/scripts/prepare_reference.py",
+    "sha256": "c08afd72eda30539f96e3291240cedd078314a3331c44a438227e6ce3f23039b",
+    "original_sha256": "f95533a33aba5beda00e84401b95f7d3236c9fb87ea98789903b85fbd6b8a1a4",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "36_single_cell_reference_validation/scripts/run_bayesprism_validation.R",
+    "sha256": "0e87a05a5cc22bfcf9bf78f7d5b021d7a569d932ac02410afceb05cc98265e65",
+    "original_sha256": "54c41449228f30c4752f68926984699ce6ecff5a2ae5193257655ad64e601420",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "36_single_cell_reference_validation/scripts/seal_stage.py",
+    "sha256": "40594484771e94e0bc398f2491b1571e6da952ea1838f37427b2081d2ee89d83",
+    "original_sha256": "a4f1a5d1c8fb9601935ab01b339b3765dc19b4ea4d6720b2499da197c78b4e20",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "36_single_cell_reference_validation/scripts/summarize_validation.py",
+    "sha256": "bdeb305aa172b25f24629fe78c3849595d2f4f517adb0a68998e6b1401cae0e8",
+    "original_sha256": "b2c741d8d96a331a46bfa38b1f3bca6e4efdc27fa8b754899ce3c1a835d771c3",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "36_single_cell_reference_validation/scripts/validate_reference.py",
+    "sha256": "a7b0f41fe409b3f32c133ad2584147a9dd8f19904e4a57ac68d710622d843ccd",
+    "original_sha256": "f5f932ef384dcfdb9c3e3a0dff7209dbe560475da5740da2243999c5a0f70829",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "37_reference_ambiguity_sensitivity/scripts/audit_reference_protocol.py",
+    "sha256": "e35a21fe2332465326eb9511d4c6a32f76e3a7b4d290d73d16ebbaf1bd07e5db",
+    "original_sha256": "a8e97640bedd0fda94719d3e70366797a2922d47de30fb4141abfcd8dc01cf3c",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "37_reference_ambiguity_sensitivity/scripts/audit_saved_models.R",
+    "sha256": "ceae74cbb840dd7128bfb36aed4ed791b1d1999c0234b7863ffd9e7fb374847c",
+    "original_sha256": "4771a650b5fb3dd210bef72365711d84ced0506c605de8d9af7e3b8814cd2e0a",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "37_reference_ambiguity_sensitivity/scripts/build_report.py",
+    "sha256": "9ab4e1f93b396aa7e082e92e7ba23f3bb66b47ef6c3a917ba62b37728b5ad2ca",
+    "original_sha256": "78efe132b33e87f1cb559812954b4859ea773730582901d24fa8131fd54a7743",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "37_reference_ambiguity_sensitivity/scripts/finish_when_ready.py",
+    "sha256": "48bbdd1df706daa74f8fcac835459efb4c287b66a9d77b1372f3a3a00a7e5826",
+    "original_sha256": "87e39b05a05c45ee659ff0e9e4e6dd7f541bc424b442ee627d141672a8707df1",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "37_reference_ambiguity_sensitivity/scripts/fit_excluded_reference.R",
+    "sha256": "6a5ea4a6cda25cfbcd3e18cbb46c62c540be04bfe72e0a51e23699f69ac73dbb",
+    "original_sha256": "78ee5f0cec4e901704a7cac6d60df3afb9057895d677df056c6b95a00a482ab6",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "37_reference_ambiguity_sensitivity/scripts/plot_paired_results.R",
+    "sha256": "8d5a21e7d3d5c4d1305c1c2d644d35375f8db37f30d3068babf3ddf84628047c",
+    "original_sha256": "64278429b920bbfdf119163db0fb944522e8f27481cb94f196535a96d002017c",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "37_reference_ambiguity_sensitivity/scripts/prepare_paired_inputs.py",
+    "sha256": "e06971cdb9f05c9deb55781526c8878b23ff38a4a8c1ca010024141b34b28cd4",
+    "original_sha256": "3197e8392701435c260f0360d90bf9be5cf986ecde3087d958e0015a8729aa04",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "37_reference_ambiguity_sensitivity/scripts/seal_stage.py",
+    "sha256": "73766998e86aea3b8e3affc564ba0ce322c8e69785192f0f46a0ed49237acfa5",
+    "original_sha256": "6716a505104b6748996f757371d026aec08eb65d3fbe2798bbb4390c46b3da32",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "37_reference_ambiguity_sensitivity/scripts/summarize_paired_results.py",
+    "sha256": "5bd11a2b7f96070543654b1adc4694166ee1e7f5a59c9cda6d443d1b3acb3a65",
+    "original_sha256": "8899db9d622ec1d657ae91da4bac3bb4e2354d4293f02b400cd48cec51b57bf4",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/audit_bulk_prism.R",
+    "sha256": "90e241786678eb1d7d5e50f7cc86f0552404231340ba483ded431b5f125efc7d",
+    "original_sha256": "8e389c424fd8901c69f707a21d5c58771c94dd10b0c9a8c03f00046be00fb55c",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/audit_flagged_bulk.py",
+    "sha256": "05cb609b65ae059dd106f266b0e78ebb18f5f1daa71699be70626cd38348f7ab",
+    "original_sha256": "ee9260793b322bdd755dcc99df03a1ee268f45ce12aa10ecbb7b6493fcb945fb",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/audit_saved_models.R",
+    "sha256": "bf176a6ec84a295b09c16f055001beef16fbb4f22bf9f68afa103577becd5737",
+    "original_sha256": "ffc76286f091b7c98211bb5a21c11a204a6c6b39066cd7dae72b9aa7601f9f6d",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/build_report.py",
+    "sha256": "48bf308912ed8d7ebf3ce0556ebeb85e76e456121326c4f427e6d4134383dfb0",
+    "original_sha256": "9961b83733686ad6bcb983fd82b13c2c0e2d9a6c1a4cfb30d56af95674f613fd",
+    "change": "Two public case identifiers removed from narrative report text; calculations unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/bulk_input_qc.py",
+    "sha256": "abc37ecf9f26d39e261f5683344c0bc143a9f0ce42bb97890536614f091a4f00",
+    "original_sha256": "60ee57d7da0b4fdadcb93a5a4eb60e2f2b61098c37a9d5b2f49d883d88feaefc",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/finalize_stage.py",
+    "sha256": "1258c00d3057cfa04ff2a270961083d822a5ff569f9e52ff169de535f4bba821",
+    "original_sha256": "7ca41aefd23b31a0e821463a045876e7f48df3e0f5a89fa2229d646ef9955983",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/finish_when_ready.py",
+    "sha256": "de58fcf6b68bc63674df0eab7a29ce56e4b3fa5482f0bc417c82f5962a72d4a7",
+    "original_sha256": "a19c969e10e41d394139aefe5f4b367d392cd4dbddc2de951a2d1d71c8f018d6",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/fit_paired.R",
+    "sha256": "2b6a85356d9a97db831d33f1ec0181008eadb6c364e0413c6d6da2dbec67f9cd",
+    "original_sha256": "8c071c48a828a19441d17ce24bb0e16e3bf042987dd5d393de90f4f0f3d4e013",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/independent_metric_check.R",
+    "sha256": "ba60f1a3545c30fc3dab888b9e3fbc18f1af3fd906e3a1b3f266460b1fceaf41",
+    "original_sha256": "6c89b21b1625c6e1d019bd406a1389012411d4379ac9bb56b0e831a5afc1efc3",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/plot_bulk_QC.R",
+    "sha256": "6cba7b967b7b3d324d72dcf18bf4dabb5ebca78deb6db43d7425144dd3323899",
+    "original_sha256": "f15accd2e25f9f42fd79363b43ee14561a23a384e7396a8de90e2bd3e790de41",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/plot_paired.R",
+    "sha256": "0ed4a2f9539cbe683143f37c5e539cfa07b68fc1f31e667e78c3b0131c660d9f",
+    "original_sha256": "0ed4a2f9539cbe683143f37c5e539cfa07b68fc1f31e667e78c3b0131c660d9f",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/prepare_inputs.py",
+    "sha256": "93683464be286d3066e30d823c77ade085894b29f302b01d04e272a13f3d8e09",
+    "original_sha256": "3c2a2e6c22415571fc71a3b10ded674efc2596d17c3183e4b7752a85a2b26dfb",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/summarize_paired.py",
+    "sha256": "0b60a4ee27429f663713f7117e48b3f849441c6ab6b0da188e947709238f2462",
+    "original_sha256": "2a93f3e251c17f1acb528b05dea3356c9a626e802ca0415b108481592f055332",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "38_reference_transport_validation/scripts/verify_bulk_checkpoint.py",
+    "sha256": "6fd038bfb4652745c02baa9db229052993be5e20731733e61110962833fa17f5",
+    "original_sha256": "5ba70df7e388eb0a6c1a299cfe7796ff4a9c5d26eeec60be9a20e7e6c7cd963e",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "39_patient_cell_composition/scripts/audit_patient_job.R",
+    "sha256": "28b43c98d24433edc7c97f7013c367583c5dbb6ffa7795e6aa8461616a55d52c",
+    "original_sha256": "7a4cf09b24ecb42ec2692ca59f4d92e8c24f875bfe5b00a24ac9cbb6fa805bd8",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "39_patient_cell_composition/scripts/build_report.py",
+    "sha256": "f011b6e1b88d647c8f51556981bf7969b93a07837177b3a086665dcc97d5fa49",
+    "original_sha256": "6bf961e51daf376ecc4b50172b6d2d4e2e21574f38b9f15b5c8ce990aa92fe39",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "39_patient_cell_composition/scripts/final_review_tables.py",
+    "sha256": "4dff52c4eb92ad8a20e0ad23b782de43d59199fdbbe06ff3fc31c215231099ec",
+    "original_sha256": "1c58710d58137e663d0327bcefb4e3bdd6bc07561c03b495a4eb3627c42e3d49",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "39_patient_cell_composition/scripts/fit_patient_job.R",
+    "sha256": "c45761160acdbbd8c4fee374442851933bd55fca3f91f22851e2cfad349c0783",
+    "original_sha256": "3f1e94d7d59604e8a83df61a68313e5d3c0bf9cb25a4a149830278285f5d84c5",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "39_patient_cell_composition/scripts/independent_stability_check.R",
+    "sha256": "733e00649b40e69be289a86ecd97fcc9774c5b5e32f2525273071658ba377bfa",
+    "original_sha256": "eebaea8daf8a9a9158b06ff646bb6c519cd3a0baac97aec30008d4315af6bac0",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "39_patient_cell_composition/scripts/plot_final_review.R",
+    "sha256": "fcc3ab838ceb422670a5ae565a1b17524425ce7aa148b7a525a2a0c345685475",
+    "original_sha256": "9930954dfe1a5e91d6096aafbe9484e59fdd0a54e78b62e81d6678f5a141f031",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "39_patient_cell_composition/scripts/prepare_inputs.py",
+    "sha256": "441f2cb1883ba0d16958ae315646fbd070aa309e3b50ec1b9677315b21d93a62",
+    "original_sha256": "57c31d65bc9d897a2940de5d67913d3aee09a800b000502ae0fdf0fc49522be0",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "39_patient_cell_composition/scripts/run_queue.py",
+    "sha256": "69cddd6cf5b3bd7a6fe3cc87b44b0a7adf804a1fcf98634cbae0086140d629f4",
+    "original_sha256": "118e45071972bee101bdaac9f09152f0faf0dc527d62c6eae24aeab7d75d54bb",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "39_patient_cell_composition/scripts/seal_stage.py",
+    "sha256": "69c07fcbfd16728e0066c1747994a1922334f84adaa1ebd7c942fe7d864240e8",
+    "original_sha256": "1db30e180e5c822644211f41820b2ba9ca8f279b9fa77fadb3df380356cd9845",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "39_patient_cell_composition/scripts/summarize_available.py",
+    "sha256": "6f553c2164e13f3eaf70b0f56e153082110a19d21f29bcc426e77d05f8b997fc",
+    "original_sha256": "ad75b3085eb6b01adc76ad5b123592a77d6b7eb057a93740847b0a3e651e879b",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "39_patient_cell_composition/scripts/test_checkpoint_equivalence.R",
+    "sha256": "130bceb257d96af70cd7ca328c6d2c7875b76e38ec026216067e6d7bd843099d",
+    "original_sha256": "b4d4b522a10088d893a5f11cc6604fdd3fd2a20f4a881fa29642d1401fb47909",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "40_cell_biological_plausibility/scripts/finalize.py",
+    "sha256": "7663ec21cac8cef1c8c00f195f93136feeebdf8f7e4cb2e9e2b954d757a8732e",
+    "original_sha256": "52172024a0c7f45eaf903e7dd2ab473f3d471338115edc0b346c0f7b4570320b",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "40_cell_biological_plausibility/scripts/prepare.py",
+    "sha256": "afbd0f7eb89499cf35de459905456cc6a195982ad135ddb51bc56c6e76eab61e",
+    "original_sha256": "97cb5ba4844914d23573f0ea14f0b2b57e4e34ae90ed2b95a1194e74738ccf5b",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "40_cell_biological_plausibility/scripts/run_MCP.R",
+    "sha256": "c3ce2a55210ebce038af4447ba3cecb6e635f2854e232c892da439e77e51fd17",
+    "original_sha256": "f16b77a920283cf9e25fb72579b057b2a288f0111628640495cf4a62d014adad",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "40_cell_biological_plausibility/scripts/summarize.py",
+    "sha256": "7274e54f914b9eee3e3b55a1fdd27142bb0c9e8fbf875a6bac2a9c0d9eee31ea",
+    "original_sha256": "6522fc0f16727dbe802d1decaab6ac562a54ffceb1f207da49d70465e8802245",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "40_cell_biological_plausibility/scripts/verify_and_plot.R",
+    "sha256": "3d3b0b94d58a1081e99d8ceaf170fbbaadf2dddf0f77cdb92a544664906eda7f",
+    "original_sha256": "ca72bf7cac2dcbbdf62fc3dbdae8f8b9549c7f7fde8130ed8a8f9737ec0d9955",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "41_imaging_expression_associations/scripts/finalize.py",
+    "sha256": "a1c189f3e018067166ce65a49463bade71db35868d3485ab76d6ca6780e90921",
+    "original_sha256": "000c2494f9352b565567f9ea54f65b5edd0eb2175b4b7c05b553ca47a85cd0b6",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "41_imaging_expression_associations/scripts/frozen_permutation_core.py",
+    "sha256": "311221d2f327ca673f5081d7bdc6922ecebb11f7668cde6cfa4ec8cc491af442",
+    "original_sha256": "311221d2f327ca673f5081d7bdc6922ecebb11f7668cde6cfa4ec8cc491af442",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "41_imaging_expression_associations/scripts/plot.R",
+    "sha256": "df8aeb476375567a58af821faffc08aeda8044f16eb0399b6cfee692a0f74739",
+    "original_sha256": "89820a20287090e741c4b45781a681efe3b86245d5d41714a7a5628398e52daa",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "41_imaging_expression_associations/scripts/prepare.py",
+    "sha256": "de5a644b14ef971b77305079ad519adf4454b5a44f609aaf38e27fc25df88005",
+    "original_sha256": "03172b07e98732a8bb5d4ece27480c72ef9aed3ebb8b56be4eb159f18bddab59",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "41_imaging_expression_associations/scripts/run.py",
+    "sha256": "57108005ae6c89fbe032671f64636b16b84225678b26662cd19fff0dfbf8e111",
+    "original_sha256": "77b0c0293b4e569067aa7d4e7e56d2dac6c29ae0b4c48886dd62da938d3959d4",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "41_imaging_expression_associations/scripts/summarize.py",
+    "sha256": "4e90e793a6d992dfe08944044b19493aac47a9b4a5ff4fb56c7bef3ba4feb3cb",
+    "original_sha256": "17128b3e435759b8a215101998c87fabc40fecd5412b0d585ab346f774fd301d",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "41_imaging_expression_associations/scripts/verify_python.py",
+    "sha256": "7ccff9f662cbb9a9ed6fcbb8c01331e9926e6341198c9bd0f451172ebdad5f22",
+    "original_sha256": "f629b382e92cb23e27fa889cd5c8c0d382c7442b2601184efa8b713b116c6c46",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "41_imaging_expression_associations/scripts/verify_R.R",
+    "sha256": "fc8a87d0372b5bd350a9c48a093bf4ba3c9f82410c0d36fc65a9732d6a9ded9d",
+    "original_sha256": "01952a9e61d9506d1ed94a99b1b0c0bfe6359a662bcb69fd25602a1489b51a52",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "42_endothelial_state_mapping/scripts/analyze.py",
+    "sha256": "e13894594a217c14d9bd75f58621aa157b83a51dbaae3a86134bb2fc927d8a40",
+    "original_sha256": "447ba8835243fba91ae9426333618e33830ff4ee56e46d851589825ca65fa450",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "42_endothelial_state_mapping/scripts/extract.py",
+    "sha256": "912793a4b1c5b94a02599fae3098805672c48bd92746d5ee04780cc20334fdc5",
+    "original_sha256": "dc1ee666377455119fa27fc4cc28aacbd390d67a90796d70dd1c8668b1c5ed51",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "42_endothelial_state_mapping/scripts/finalize.py",
+    "sha256": "335853ff42fd0e72f2eac7c12ca2760cc88b8be67f1cffc044041fbb39d1ee3b",
+    "original_sha256": "9e94bd4a14fb9b4cdb0de73593d39bc06878c05af57403678c0844810348eba5",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "42_endothelial_state_mapping/scripts/specificity_and_verify.py",
+    "sha256": "2d04db33b1c79873087246772addb6d2bd372a552662e46f6a9fc0fe6ff18522",
+    "original_sha256": "c488293502edd897536858a42ad9f6b0110626550e05ef67fb04405b1de68e19",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "42_endothelial_state_mapping/scripts/verify_candidates.R",
+    "sha256": "7c70b9f3ca72cedd8191821c1ee78713c4da648a3cfafe80b0e3191cb0ce13c0",
+    "original_sha256": "b7762f06ca99bb4aae34e90893410f44f198d920182b57ebe8e934ee59cd1187",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "42_endothelial_state_mapping/scripts/verify_plot.R",
+    "sha256": "312d27ca99d82c6d92d932aefd861da551bc21a6127a86a044f81353147f3326",
+    "original_sha256": "f8ab412023cfc9efee141fa993c234c961dab55f1464d62ff85c315fb73e34fc",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "43_endothelial_lineage_specificity/scripts/analyze.py",
+    "sha256": "dfc06852cef5f8b4c09f4370afafd49715b34e6783c148e1e3ecb4b5ac7a6e12",
+    "original_sha256": "9bdd9026cfbfe81513575a453a84c730f5217943b4e38252442b9e33e130147d",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "43_endothelial_lineage_specificity/scripts/extract.py",
+    "sha256": "fd5b350363447ac38915d4619277855216e366871f45fa44d7789e54ec8b4334",
+    "original_sha256": "ae704a843a650436a945db595e3e37162eb019d859201cb2d5da609cf5f19b80",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "43_endothelial_lineage_specificity/scripts/finalize.py",
+    "sha256": "60b968782f6ad5ba819dcfbb11e4f69b113fa49173770263c5b8eadde374f3ee",
+    "original_sha256": "983c6fc9e3ebe659532c2f79abca62c6459f4f39f1e92552d46e052bc4c30b5a",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "43_endothelial_lineage_specificity/scripts/refine_figure_labels.py",
+    "sha256": "033248f56ab0ef6ec325c233a3e29885b01e1f622b9e28c633c60254add5f1e4",
+    "original_sha256": "cb8012f90a4f3e2d6da73776dddf2b363013da00a913aead4b461bd13d8f3fe9",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "43_endothelial_lineage_specificity/scripts/verify_plot.R",
+    "sha256": "6b77673b09be64ca2ddd9b5025f924d7b32752f481755202039b4ddc7c5abf46",
+    "original_sha256": "6b77673b09be64ca2ddd9b5025f924d7b32752f481755202039b4ddc7c5abf46",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "44_candidate_stability_bulk_feasibility/scripts/analyze.py",
+    "sha256": "737422ffef02da3cd717b73b6d551aaf210afb36aee0358cb832e7ef8c424f20",
+    "original_sha256": "6c615de708d82945ac5a73aea66d55e38aaa2caa91a5648f42a33440a591d54f",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "44_candidate_stability_bulk_feasibility/scripts/finalize.py",
+    "sha256": "68469e33890d10972900a03c38e252c4d98d0be09a46da6cdbdc6fe5760fbd62",
+    "original_sha256": "b98c91558dbf8db0ca4a0f17b5d3a12f185147bc219cb1ae8bf766d8551e6c19",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "44_candidate_stability_bulk_feasibility/scripts/verify.R",
+    "sha256": "26ce843c06b5443b6984d2a3ccee0375bd185d8a8295f9799049c1439f941598",
+    "original_sha256": "88df1916197ac57622fe23d3caa03ced1db1c1f33675c324f299484096e4a8c2",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "45_independent_scRNA_intake/scripts/download.py",
+    "sha256": "8aff37ba3b300baec90846a1a7a67981bca6f3a7169f1ae607f36f9160502999",
+    "original_sha256": "bd5ac741ef51254b75c75510c849e963bb58e34a9911fa2ab3f7b40ec813bf90",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "45_independent_scRNA_intake/scripts/finalize.py",
+    "sha256": "d55588fc49561d04d6cd62667d756494831ce8fcc1ca815b399b28f280ec1520",
+    "original_sha256": "5308f3c017e98c79e6f33d8b702c565cece9e277a792af82c1932b0474c6b460",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "45_independent_scRNA_intake/scripts/matrix_audit.py",
+    "sha256": "67692b5d2e3c39dc1c9dbd44564ac1b58d38caac1fdad1fdaabad7efce8e5eb0",
+    "original_sha256": "72b9eeb0d786bbf006fac224258e41181f1194418ea67552aeb96436baefac5e",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "45_independent_scRNA_intake/scripts/metadata.py",
+    "sha256": "e8fb94735b8312c75ec4a8dff247b956cb826b510acfc15125e227969decbf0d",
+    "original_sha256": "e24e3cb955e083db9acabee09861fcff2a7e3f900065ef11190e4f072f6d7f0f",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "45_independent_scRNA_intake/scripts/resume_parallel.py",
+    "sha256": "b0c772cefc521250e011ffbc13c53f0f3fd0ef10d36cbb59c8056d9efcfeec62",
+    "original_sha256": "7d9f7a67b8f8528c166b1121f071f63138fb14f91fdf0a1226a92a14fce1c1da",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "45_independent_scRNA_intake/scripts/verify.R",
+    "sha256": "669b2b2eb785d38159ee15e08dac8e369710c160aa546c4372651afb589f6404",
+    "original_sha256": "a8a9e7f0a9632c3fffdde2bb0e26d864f031392431f3ba1dd7fa70cf64e21343",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "46_candidate14_imaging_associations/scripts/finalize.py",
+    "sha256": "c7c19bdf5986a1ee4a02253d9013af92d42faadefea2f8e5b767f3ff7da7341b",
+    "original_sha256": "ead02d19da4b47fcf3c3ebb11ff98386d7ad77c37cf6ac6293d5416d45f438a7",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "46_candidate14_imaging_associations/scripts/frozen_permutation_core.py",
+    "sha256": "f8ec72836df0433209601f3f353f8327aa85864d7cee13ff3016b7d90b1e25ed",
+    "original_sha256": "f8ec72836df0433209601f3f353f8327aa85864d7cee13ff3016b7d90b1e25ed",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "46_candidate14_imaging_associations/scripts/plot.R",
+    "sha256": "a1e6476d44ed2cce09ba3afeb99dd595859a3efa5bcacbde60c5fa82c433e18d",
+    "original_sha256": "d54d981f6b582287b1de91fff213e150663671e4d1d8309bde128163740693ce",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "46_candidate14_imaging_associations/scripts/prepare.py",
+    "sha256": "b6f32b6834dfe3cd4176e7ebc3edf0f8a6e259a909da169a8cf22989b411392c",
+    "original_sha256": "bf5ddbdcad09dcbef77eb1ac4389c1ddc5bcfa60386bc7b84cc82aea317f7c53",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "46_candidate14_imaging_associations/scripts/run.py",
+    "sha256": "f1dddbfd1946a87094eafb667f47df2ba33ffab31bf2c2c3d295cdec19307788",
+    "original_sha256": "f1dddbfd1946a87094eafb667f47df2ba33ffab31bf2c2c3d295cdec19307788",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "46_candidate14_imaging_associations/scripts/summarize.py",
+    "sha256": "1c0e9b1e46b3d7718abd49eca8522b42ec47cdc9b5cdc582d0e44e6acf437b5d",
+    "original_sha256": "9a67a600dae4042c39c8b4daea8b79e4c1e5fe8553307c53c4a436a13a31cf3f",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "46_candidate14_imaging_associations/scripts/verify.py",
+    "sha256": "cf8373ebc809e6609825b11a474206d234ec6173929ca98a6952acad79120743",
+    "original_sha256": "be60ee72c279047fee7df11f5dd09ecfed6217f3515479037932a5ea60630afa",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "46_candidate14_imaging_associations/scripts/verify_R.R",
+    "sha256": "0ab65d923a90d5f258050f3f145cb2de7ec500baeba64deb6ff14cb742af7844",
+    "original_sha256": "30cb3c85e1998e050b18a16379ff5929fa0195baad727f91542901b824f89485",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "tests/test_en_core.py",
+    "sha256": "47a6d5b83afcca6fab718ccb4277725fcaf758f2264cc1ede78dbc94835895b9",
+    "original_sha256": "7a9ffa8b7b7599d202fd6489bf3ab441ff74dc3eae126f54b75c1f1d1898731f",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "06_gnn/tests/test_gnn_core.py",
+    "sha256": "36062782b5abb9e772b416d5a65b4e7ea2c53d2b30a0b0ca9227bbdd3e1a19f6",
+    "original_sha256": "f2458e0581c2adfeeefd87829cbabadc61db5930bd2a56353ea634da174e6be6",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "06_gnn/tests/test_runner_isolation.py",
+    "sha256": "967bbc8865fd64c902b65b271e06feb206c3ad2c2af6f785ef9b1337ccd7384c",
+    "original_sha256": "df6d8b63b0208b4d6184a1019a0e5b6e87286cb53ef972bad92798a2e0c60804",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "30_local_web/server.py",
+    "sha256": "f6cd34cc2df4c5431a48e652338d21f78cf37d4ef33e5dfd5e56bc795aca83bc",
+    "original_sha256": "f6cd34cc2df4c5431a48e652338d21f78cf37d4ef33e5dfd5e56bc795aca83bc",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "30_local_web/predictor.py",
+    "sha256": "645edaef2a2ceeaff7937ba1e428b6c5899052f15408ece852fff3fa099e91ac",
+    "original_sha256": "a7fffe976db81d097b0e796e6129d32f7c1902e3bc3e9bc744072579515b83e6",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "30_local_web/imaging_worker.py",
+    "sha256": "de06322990e9326ea686a351e5e60363076b9629317ed983a6151a1b8651c0f5",
+    "original_sha256": "de06322990e9326ea686a351e5e60363076b9629317ed983a6151a1b8651c0f5",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "30_local_web/gnn_core.py",
+    "sha256": "4e3462337bd1a48ffced7e966dad1b3840f09d64d5d956b3ac8be2aab85dbeb0",
+    "original_sha256": "f2ef30e4b6fba5e9c6e1fbb459b6170c2b4f45a62b4e0d552f891db4e7896edb",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "30_local_web/static/app.js",
+    "sha256": "0f1f7d77819351c779bb37d769ffa003065b6dec2fc9fee588a6f14219ccc562",
+    "original_sha256": "0f1f7d77819351c779bb37d769ffa003065b6dec2fc9fee588a6f14219ccc562",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "30_local_web/static/boot.js",
+    "sha256": "f6a763d8281ec8a596a9d4efb20f6405afbf41d0f65c79791e3c0bd735d2d5b9",
+    "original_sha256": "f6a763d8281ec8a596a9d4efb20f6405afbf41d0f65c79791e3c0bd735d2d5b9",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "30_local_web/static/index.html",
+    "sha256": "4dfd08042383cb3aa13a069a816c40990e0292c3166ad6b6011a580ff0b3c686",
+    "original_sha256": "4dfd08042383cb3aa13a069a816c40990e0292c3166ad6b6011a580ff0b3c686",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  },
+  {
+    "path": "30_local_web/static/style.css",
+    "sha256": "e0162a4e0e746e7ed98d7ced0d1002a468f4bfff32fdd5e3ee42b73176d12d9c",
+    "original_sha256": "e0162a4e0e746e7ed98d7ced0d1002a468f4bfff32fdd5e3ee42b73176d12d9c",
+    "change": "UTF-8 text encoding/newline normalization only; source logic unchanged."
+  }
+]
